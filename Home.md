@@ -11,3 +11,11 @@ Eventually we might add some more structured project documentation here. For now
 ## Other things to look into, potentially
 
 * https://datajoint.io/
+
+## Releasing to PyPI
+
+A reminder of the steps needed for a clean release to PyPI
+* update the changelogs
+* make a Github release
+* (optional) follow the [packaging instructions](https://packaging.python.org/tutorials/packaging-projects/), upload to TestPyPI and check installation from TestPyPI works
+* Follow the instructions further to make a full PyPI release
