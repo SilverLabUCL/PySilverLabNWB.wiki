@@ -15,7 +15,8 @@ Eventually we might add some more structured project documentation here. For now
 ## Releasing to PyPI
 
 A reminder of the steps needed for a clean release to PyPI
-* update the changelogs
+* update the [change log file](https://github.com/SilverLabUCL/PySilverLabNWB/blob/master/CHANGELOG.rst)
 * make a Github release
 * (optional) follow the [packaging instructions](https://packaging.python.org/tutorials/packaging-projects/), upload to TestPyPI and check installation from TestPyPI works
-* Follow the instructions further to make a full PyPI release
+* follow the instructions further to make a full PyPI release
+* increment the version
